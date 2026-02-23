@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">Mon<span class="highlight">Portfolio</span>.</div>
+        <ul class="nav-links">
+            <li><a href="#home">Accueil</a></li>
+            <li><a href="#about">À propos</a></li>
+            <li><a href="#skills">Compétences</a></li>
+            <li><a href="#projects">Projets</a></li>
+            <li><a href="#contact" class="btn-nav">Me contacter</a></li>
+        </ul>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Section Accueil (Hero) -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <span class="subtitle">Bienvenue dans mon univers</span>
+            <h1>Je suis <span class="highlight">Développeur Web</span><br>Créatif & Passionné.</h1>
+            <p>Je transforme vos idées en expériences numériques modernes, performantes et esthétiques.</p>
+            <div class="hero-btns">
+                <a href="#projects" class="btn">Voir mes projets</a>
+                <a href="#contact" class="btn btn-outline">Me contacter</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Section À propos -->
+    <section id="about" class="container section-padding">
+        <h2 class="section-title">À propos de moi</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>Passionné par le développement web depuis plusieurs années, j'aime résoudre des problèmes complexes et créer des interfaces intuitives. Mon objectif est de fournir un code propre et maintenable tout en soignant l'expérience utilisateur.</p>
+                <div class="stats">
+                    <div class="stat-item"><strong>3+</strong> Années d'expérience</div>
+                    <div class="stat-item"><strong>20+</strong> Projets réalisés</div>
+                    <div class="stat-item"><strong>100%</strong> Satisfaction</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Compétences -->
+    <section id="skills" class="container section-padding">
+        <h2 class="section-title">Mes Compétences</h2>
+        <div class="skills-grid">
+            <div class="skill-card"><i class="fab fa-html5"></i><h3>HTML5</h3></div>
+            <div class="skill-card"><i class="fab fa-css3-alt"></i><h3>CSS3</h3></div>
+            <div class="skill-card"><i class="fab fa-js"></i><h3>JavaScript</h3></div>
+            <div class="skill-card"><i class="fab fa-react"></i><h3>React</h3></div>
+            <div class="skill-card"><i class="fab fa-git-alt"></i><h3>Git</h3></div>
+            <div class="skill-card"><i class="fas fa-database"></i><h3>SQL</h3></div>
+        </div>
+    </section>
+
+    <!-- Section Projets -->
+    <section id="projects" class="container section-padding">
+        <h2 class="section-title">Mes Projets Récents</h2>
+        <div class="projects-grid">
+            <!-- Exemple de carte projet -->
+            <div class="project-card">
+                <div class="card-image" style="background-image: url('https://placehold.co/600x400/f3f4f6/1f2937?text=Projet+1');"></div>
+                <div class="card-content">
+                <h3>Projet 1</h3>
+                    <p>Une application web complète avec authentification et base de données.</p>
+                    <a href="#" class="link-text">Voir le code <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="card-image" style="background-image: url('https://placehold.co/600x400/f3f4f6/1f2937?text=Projet+2');"></div>
+                <div class="card-content">
+                <h3>Projet 2</h3>
+                    <p>Site e-commerce responsive avec panier et paiement Stripe.</p>
+                    <a href="#" class="link-text">Voir le code <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="card-image" style="background-image: url('https://placehold.co/600x400/f3f4f6/1f2937?text=Projet+3');"></div>
+                <div class="card-content">
+                <h3>Projet 3</h3>
+                    <p>Dashboard analytique pour visualiser des données en temps réel.</p>
+                    <a href="#" class="link-text">Voir le code <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="container section-padding contact-section">
+        <h2 class="section-title">Me Contacter</h2>
+        <div class="contact-container">
+            <form class="contact-form">
+                <div class="input-group">
+                    <input type="text" placeholder="Votre Nom" required>
+                    <input type="email" placeholder="Votre Email" required>
+                </div>
+                <input type="text" placeholder="Sujet" required>
+                <textarea rows="5" placeholder="Votre Message" required></textarea>
+                <button type="submit" class="btn">Envoyer le message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="social-links">
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+        <p>&copy; <span id="year"></span> Mon Portfolio. Tous droits réservés.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
